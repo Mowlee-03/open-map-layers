@@ -355,7 +355,7 @@ export default function MapView() {
 
   useEffect(() => {
     setIsLoadingData(true);
-    fetch("/CAN_enriched_with_Docket_Subdivision_doorfix_v4_complete.geojson")
+    fetch("http://192.168.31.20:4000/pg/consumers")
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();

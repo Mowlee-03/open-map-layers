@@ -129,7 +129,7 @@ export default function MapView() {
 
   // ✅ Load GeoJSON
   useEffect(() => {
-    fetch("/CAN_enriched_with_Docket_Subdivision_doorfix_v4_complete.geojson")
+    fetch("/CAN_CONSUMER.geojson")
       .then((res) => res.json())
       .then((data) => {
         setGeoData(data);
